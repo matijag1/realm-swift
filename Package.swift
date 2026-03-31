@@ -55,7 +55,7 @@ let package = Package(
             targets: ["Realm"]),
         .library(
             name: "RealmSwift",
-            type: .dynamic,
+            type: .static,
             targets: ["RealmSwift"]),
     ],
     dependencies: [
